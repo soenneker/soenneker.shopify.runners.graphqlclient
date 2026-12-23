@@ -45,13 +45,13 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Runners.Hosting" Version="11.0.1" />
+        <PackageReference Include="Soenneker.Runners.Hosting" Version="11.0.2" />
         <PackageReference Include="Soenneker.Extensions.LoggerConfiguration" Version="11.0.1544" />
         <PackageReference Include="Microsoft.Extensions.Hosting" Version="11.0.1" />
         <PackageReference Include="Soenneker.GraphQL.Generator" Version="11.0.268" />
         <PackageReference Include="Soenneker.GraphQl.Schema.Conversion" Version="11.0.133" />
-        <PackageReference Include="Soenneker.GraphQl.Schema.Download" Version="11.0.270" />
-        <PackageReference Include="Soenneker.Managers.Runners" Version="11.0.2904" />
-        <PackageReference Include="Soenneker.Utils.File.Download" Version="11.0.1968" />
+        <PackageReference Include="Soenneker.GraphQl.Schema.Download" Version="11.0.271" />
+        <PackageReference Include="Soenneker.Managers.Runners" Version="11.0.2905" />
+        <PackageReference Include="Soenneker.Utils.File.Download" Version="11.0.1969" />
     </ItemGroup>
 </Project>
