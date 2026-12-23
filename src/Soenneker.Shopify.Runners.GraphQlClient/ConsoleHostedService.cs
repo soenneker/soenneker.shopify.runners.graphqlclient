@@ -5,6 +5,7 @@ using System.Diagnostics;
 using System.Threading;
 using System.Threading.Tasks;
 using Soenneker.Shopify.Runners.GraphQlClient.Utils.Abstract;
+using Soenneker.Runners.Hosting;
 
 namespace Soenneker.Shopify.Runners.GraphQlClient;
 
@@ -72,12 +73,5 @@ public sealed class ConsoleHostedService : IHostedService
     /// </summary>
     /// <param name="cancellationToken">The cancellation token.</param>
     /// <returns>A task that represents the asynchronous operation.</returns>
-    public Task StopAsync(CancellationToken cancellationToken)
-    {
-        if (_logger.IsEnabled(LogLevel.Debug))
-            _logger.LogDebug("Exiting with return code: {exitCode}", _exitCode);
-
-        Environment.ExitCode = _exitCode.GetValueOrDefault(-1);
-        return Task.CompletedTask;
-    }
+    public Task StopAsync(CancellationToken cancellationToken) => RunnerHost.Stop(_exitCode, _logger);
 }
