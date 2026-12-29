@@ -52,6 +52,6 @@
         <PackageReference Include="Soenneker.GraphQl.Schema.Conversion" Version="11.0.135" />
         <PackageReference Include="Soenneker.GraphQl.Schema.Download" Version="11.0.275" />
         <PackageReference Include="Soenneker.Managers.Runners" Version="11.0.2920" />
-        <PackageReference Include="Soenneker.Utils.File.Download" Version="11.0.1974" />
+        <PackageReference Include="Soenneker.Utils.File.Download" Version="11.0.1975" />
     </ItemGroup>
 </Project>
